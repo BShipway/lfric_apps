@@ -53,8 +53,8 @@ vertadvect_forcing=.false.,
 wind_forcing='held_suarez',
 /
 &extrusion
-domain_height=85000,
-method='um_L85_50t_35s_85km',
+domain_height=30000.0,
+method='dcmip',
 number_of_layers=85,
 planet_radius=6371229.0,
 stretching_height=16641.984,
