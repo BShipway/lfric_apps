@@ -26,7 +26,7 @@ stochastic_physics='none',
 surface='none',
 /
 &damping_layer
-dl_base=40000.0,
+dl_base=24000.0,
 dl_str=0.05,
 dl_type='standard',
 /
@@ -365,7 +365,7 @@ slice_order='parabola',
 special_edges_monotone=0,0,0,1,1,1,
 splitting=6*2,
 substep_transport='adaptive',
-theta_dispersion_correction=.true.,
+theta_dispersion_correction=.false.,
 theta_variable='virtual_dry',
 transport_ageofair=.true.,
 use_density_predictor=.false.,
